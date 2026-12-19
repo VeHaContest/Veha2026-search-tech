@@ -1,6 +1,6 @@
-/* ============================ REQUIREMENTS ============================ */
+/* ============================ LTL-properties ============================ */
 
-/* functional */
+/* functional props */
 ltl R1_traction     { [] (drive -> w > 0) }                                /* safety: pedal is pressed -> power on wheels */
 ltl R2_no_stall     { [] running }                                         /* safety: ICE is always on */
 ltl R6_recover      { [] ( ([] (pedal > 0 && !brake)) -> <> (v >= 2) ) }   /* liveness: if pedal is pressed && no break
